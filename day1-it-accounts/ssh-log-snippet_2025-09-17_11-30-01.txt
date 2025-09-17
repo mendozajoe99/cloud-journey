@@ -1,0 +1,30 @@
+2025-09-17T11:03:48.168766-07:00 skeezyweezy-VirtualBox sshd[1158]: Received signal 15; terminating.
+2025-09-17T11:04:03.154645-07:00 skeezyweezy-VirtualBox sshd[10696]: Server listening on 0.0.0.0 port 22.
+2025-09-17T11:04:03.157217-07:00 skeezyweezy-VirtualBox sshd[10696]: Server listening on :: port 22.
+2025-09-17T11:06:11.272062-07:00 skeezyweezy-VirtualBox sshd[10898]: pam_unix(sshd:account): expired password for user itdrill01 (root enforced)
+2025-09-17T11:06:11.273407-07:00 skeezyweezy-VirtualBox sshd[10898]: Accepted password for itdrill01 from 127.0.0.1 port 46956 ssh2
+2025-09-17T11:06:11.274729-07:00 skeezyweezy-VirtualBox sshd[10898]: pam_unix(sshd:session): session opened for user itdrill01(uid=1003) by itdrill01(uid=0)
+2025-09-17T11:06:11.289061-07:00 skeezyweezy-VirtualBox systemd-logind[968]: New session 28 of user itdrill01.
+2025-09-17T11:06:11.309500-07:00 skeezyweezy-VirtualBox (systemd): pam_unix(systemd-user:account): expired password for user itdrill01 (root enforced)
+2025-09-17T11:06:18.569753-07:00 skeezyweezy-VirtualBox passwd[11010]: pam_unix(passwd:chauthtok): authentication failure; logname=itdrill01 uid=1003 euid=0 tty= ruser= rhost=  user=itdrill01
+2025-09-17T11:06:30.599347-07:00 skeezyweezy-VirtualBox sshd[11009]: Received disconnect from 127.0.0.1 port 46956:11: disconnected by user
+2025-09-17T11:06:30.599419-07:00 skeezyweezy-VirtualBox sshd[11009]: Disconnected from user itdrill01 127.0.0.1 port 46956
+2025-09-17T11:06:30.599550-07:00 skeezyweezy-VirtualBox sshd[10898]: pam_unix(sshd:session): session closed for user itdrill01
+2025-09-17T11:06:45.429215-07:00 skeezyweezy-VirtualBox sshd[11114]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=itdrill01
+2025-09-17T11:06:47.821761-07:00 skeezyweezy-VirtualBox sshd[11114]: Failed password for itdrill01 from 127.0.0.1 port 38570 ssh2
+2025-09-17T11:06:55.941955-07:00 skeezyweezy-VirtualBox sshd[11114]: pam_unix(sshd:account): expired password for user itdrill01 (root enforced)
+2025-09-17T11:06:55.942083-07:00 skeezyweezy-VirtualBox sshd[11114]: Accepted password for itdrill01 from 127.0.0.1 port 38570 ssh2
+2025-09-17T11:06:55.943753-07:00 skeezyweezy-VirtualBox sshd[11114]: pam_unix(sshd:session): session opened for user itdrill01(uid=1003) by itdrill01(uid=0)
+2025-09-17T11:06:55.958966-07:00 skeezyweezy-VirtualBox systemd-logind[968]: New session 29 of user itdrill01.
+2025-09-17T11:06:56.049856-07:00 skeezyweezy-VirtualBox (systemd): pam_unix(systemd-user:account): expired password for user itdrill01 (root enforced)
+2025-09-17T11:07:33.203990-07:00 skeezyweezy-VirtualBox passwd[11185]: pam_unix(passwd:chauthtok): password changed for itdrill01
+2025-09-17T11:07:33.205322-07:00 skeezyweezy-VirtualBox sshd[11184]: Received disconnect from 127.0.0.1 port 38570:11: disconnected by user
+2025-09-17T11:07:33.206078-07:00 skeezyweezy-VirtualBox sshd[11184]: Disconnected from user itdrill01 127.0.0.1 port 38570
+2025-09-17T11:07:33.206325-07:00 skeezyweezy-VirtualBox sshd[11114]: pam_unix(sshd:session): session closed for user itdrill01
+2025-09-17T11:08:25.449414-07:00 skeezyweezy-VirtualBox su[11231]: (to itdrill01) root on pts/1
+2025-09-17T11:08:25.451329-07:00 skeezyweezy-VirtualBox su[11231]: pam_unix(su-l:session): session opened for user itdrill01(uid=1003) by skeezyweezy(uid=0)
+2025-09-17T11:08:31.051157-07:00 skeezyweezy-VirtualBox su[11231]: pam_unix(su-l:session): session closed for user itdrill01
+2025-09-17T11:30:14.540487-07:00 skeezyweezy-VirtualBox sudo: skeezyweezy : TTY=pts/0 ; PWD=/home/skeezyweezy ; USER=root ; COMMAND=/usr/bin/chage -l itdrill01
+2025-09-17T11:30:14.549245-07:00 skeezyweezy-VirtualBox sudo: skeezyweezy : TTY=pts/0 ; PWD=/home/skeezyweezy ; USER=root ; COMMAND=/usr/bin/passwd -S itdrill01
+2025-09-17T11:30:14.601231-07:00 skeezyweezy-VirtualBox sudo: skeezyweezy : TTY=pts/0 ; PWD=/home/skeezyweezy ; USER=root ; COMMAND=/usr/bin/sh -c 'tail -n 200 /var/log/auth.log | grep -E \'itdrill01|sshd\' || true'
+2025-09-17T11:30:14.611580-07:00 skeezyweezy-VirtualBox sudo: skeezyweezy : TTY=pts/0 ; PWD=/home/skeezyweezy ; USER=root ; COMMAND=/usr/bin/sh -c 'tail -n 60 /var/log/auth.log | grep -E \'itdrill01|sshd\' || true'
